@@ -1,0 +1,6 @@
+{
+  "name": "Umrah Niyyah — Сделай Шаг к Умре",
+  "description": "Сделайте намерение (Ният) совершить Умру, получите поддержку Камчыбека, создайте красивую именную карточку-билет для соцсетей и сделайте первый шаг к священной поездке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
